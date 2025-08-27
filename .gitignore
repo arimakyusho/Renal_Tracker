@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+
+# Database
+renal_tracker.db
+
+# Reports & Archives
+_REPORTS/
+*.pdf
+*.rar
+
+# macOS system file
+.DS_Store
